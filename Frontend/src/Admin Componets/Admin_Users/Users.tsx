@@ -95,7 +95,7 @@ function Users() {
 
   return (
   <>
-    {((!isLoading && !isError) && 
+    {((!isError) && 
     <div>
        <h1 className="text-xl lg:text-2xl font-semibold Accent_Color">All client Users</h1>
        <Admin_Search searchedAdmin={searchedAdminUser} setSearchedAdmin={setSearchedAdminUser} message="Search for Users"/>

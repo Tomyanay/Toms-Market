@@ -101,7 +101,7 @@ function Create_Product() {
             minLength:{value:3, message:'name must be between 3 and 255 character'},
             maxLength:{value:255,message:'name must be between 3 and 255 characters'}
           })}
-          type="text" 
+          type="text"
           id="images" 
           placeholder='Enter Product image URL' 
           autoComplete='off' />
@@ -130,7 +130,7 @@ function Create_Product() {
           {...register('category')}
             id="Geners"
             autoComplete="off">
-          {Geners.map((v)=><option className=" capitalize" key={v}>{v}</option>)}
+          {Geners.map((v)=><option className="capitalize" key={v}>{v}</option>)}
         </select>
        </section>
 
@@ -139,7 +139,7 @@ function Create_Product() {
          <textarea 
            {...register('description',{required:'this field is required',
              minLength:{value:3, message:'description must be between 3 and 255 character'},
-             maxLength:{value:255,message:'description must be between 3 and 255 characters '}
+             maxLength:{value:255,message:'description must be between 3 and 255 characters'}
            })}
            id="Description"
            autoComplete='off' 

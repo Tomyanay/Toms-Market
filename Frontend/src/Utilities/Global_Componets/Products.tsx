@@ -11,7 +11,7 @@ function Products({product,Eventfunc}:{product:itemtype,Eventfunc:(product:itemt
         style={{backgroundImage:`url("${encodeURI(product.images)}")`,backgroundRepeat:'no-repeat',backgroundSize:'contain', backgroundPosition:'center'}}
          className="Outer_Section_Background italic -m-0.5 sm:m-0 Card_Hover border-3 Border_Color Border_Hover rounded-xl relative cursor-pointer h-50 sm:h-65 flex flex-col justify-end ">
         <section className="text-lg sm:text-xl select-none">
-          <h1 className="line-clamp-1 font-semibold Orange_Text_Color mx-1 ">{product.title}</h1>
+          <h1 className="line-clamp-1 font-semibold Orange_Text_Color mx-1 shadow-2xl ">{product.title}</h1>
           <section className=" flex items-center ">
             <p className=" Accent_Color mx-1">{product.rating}</p>
             <FaStar className="text-yellow-300 mx-0.5 "/>
