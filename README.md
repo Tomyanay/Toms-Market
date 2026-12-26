@@ -7,6 +7,9 @@
     <br />
     Browse products, manage your cart, and enjoy a seamless shopping experience.
   </p>
+<p align="center">
+  <em>Note: Hosted on Render’s free tier—the first request after inactivity can take ~30–60 seconds to wake up. If it times out, wait a moment and try again.</em>
+</p>
 </p>
 
 ---
